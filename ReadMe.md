@@ -1,5 +1,5 @@
 # 💫 About Me:
-Backend-leaning Full-Stack Developer | 3rd-year CS student  <br>Building secure APIs, role-based systems, and workflow-driven web/mobile apps  <br>Interested in backend engineering, architecture, AI automation, cybersecurity, and DevOps  <br>Open to remote opportunities and meaningful product work
+Backend-leaning Full-Stack Developer | 4th-year CS student  <br>Building secure APIs, role-based systems, and workflow-driven web/mobile apps  <br>Interested in backend engineering, architecture, AI automation, cybersecurity, and DevOps  <br>Open to remote opportunities and meaningful product work
 
 
 ## 🌐 Socials:
